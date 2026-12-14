@@ -2,6 +2,8 @@
 
 React dashboard for exploring reactive stream events. It starts in demo mode with a local event sequence, so the graph and status behavior can be built before the backend is available.
 
+**Live demo:** [prism-virid-beta.vercel.app](https://prism-virid-beta.vercel.app/)
+
 ## Run locally
 
 ```sh
